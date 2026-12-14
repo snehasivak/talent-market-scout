@@ -1,0 +1,48 @@
+{
+  "summary": "We analyzed 25 active job postings for AI Engineer in Kochi, where pay disclosure is limited to 12.0% of listings. Top hiring organizations include Cyncly, AgileEngine, and Prevalent AI, with an annualized median salary of approximately 650,000.",
+  "insights": [
+    {
+      "topic": "demand",
+      "finding": "25 deduplicated postings found; top employers: Cyncly (5), AgileEngine (2), Prevalent AI (2).",
+      "confidence": "High",
+      "postings_count": 25,
+      "justification": "Backed by 25 deduplicated postings (>=25 threshold)."
+    },
+    {
+      "topic": "compensation",
+      "finding": "~650,000/yr annualized (12.0% disclose pay)",
+      "confidence": "High",
+      "postings_count": 25,
+      "justification": "Salaries normalized to annualized equivalents where numeric values existed."
+    },
+    {
+      "topic": "skills",
+      "finding": "Most frequently mentioned skills: Machine Learning, SQL, Python.",
+      "confidence": "High",
+      "postings_count": 25,
+      "justification": "Counted at most once per posting with common spelling aliases merged."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "ai engineer",
+    "salary_band": "~650,000/yr annualized (12.0% disclose pay)",
+    "top_skills_to_lead_with": [
+      "Machine Learning",
+      "SQL",
+      "Python"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Active market volume across multiple employers creates a competitive environment for available AI Engineer talent in Kochi.",
+  "run_notes": {
+    "questions_and_answers": {
+      "Which specific role or specialization are you hiring for (e.g., Backend Engineer, Data Analyst)?": "ai engineer",
+      "Which city or metro area should we focus on, or should we include remote roles?": "kochi",
+      "Do you have a preferred seniority level or salary period (annual vs. hourly)?": "fresher"
+    },
+    "postings_fetched": 25,
+    "postings_analysed": 25,
+    "retries_used": 0,
+    "assumptions_and_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+Initial Request: Engineer, Texas
+Q: Which specific role or specialization are you hiring for (e.g., Backend Engineer, Data Analyst)?
+A: ai engineer
+Q: Which city or metro area should we focus on, or should we include remote roles?
+A: kochi
+Q: Do you have a preferred seniority level or salary period (annual vs. hourly)?
+A: fresher

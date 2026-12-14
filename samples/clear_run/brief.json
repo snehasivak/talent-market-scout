@@ -1,0 +1,46 @@
+{
+  "summary": "The Bangalore market for Data Analysts shows active hiring across 50 deduplicated postings with a pay disclosure rate of 52.0%. The annualized median salary is 925,000 INR, supported by key employers such as Multi Recruit, Wissen Technology, and GE Vernova.",
+  "insights": [
+    {
+      "topic": "demand",
+      "finding": "50 deduplicated postings found; top employers: Multi Recruit (3), Wissen Technology (2), GE Vernova (2).",
+      "confidence": "High",
+      "postings_count": 50,
+      "justification": "Backed by 50 deduplicated postings (>=25 threshold)."
+    },
+    {
+      "topic": "compensation",
+      "finding": "~925,000/yr annualized (middle 50%: 650,000 - 1,400,000/yr; 52.0% disclose pay)",
+      "confidence": "High",
+      "postings_count": 50,
+      "justification": "Salaries normalized to annualized equivalents where numeric values existed."
+    },
+    {
+      "topic": "skills",
+      "finding": "Most frequently mentioned skills: SQL, Python, Excel, Power BI, Machine Learning.",
+      "confidence": "High",
+      "postings_count": 50,
+      "justification": "Counted at most once per posting with common spelling aliases merged."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "~925,000/yr annualized (middle 50%: 650,000 - 1,400,000/yr; 52.0% disclose pay)",
+    "top_skills_to_lead_with": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Power BI",
+      "Machine Learning"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Active hiring volume across multiple employers indicates a competitive talent market for Data Analysts in Bangalore.",
+  "run_notes": {
+    "questions_and_answers": {},
+    "postings_fetched": 50,
+    "postings_analysed": 50,
+    "retries_used": 0,
+    "assumptions_and_warnings": []
+  }
+}

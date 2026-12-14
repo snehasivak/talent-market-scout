@@ -1,0 +1,9 @@
+@"
+.venv/
+.env
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+Assignment.pdf
+"@ | Set-Content -Path .gitignore -Encoding UTF8
